@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="River Inn Resorts Sambalpur — premium stays, dining, celebrations and events.">
+  <title>River Inn Resorts | Sambalpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#home"><span>RIVER INN</span><small>RESORTS • SAMBALPUR</small></a>
+  <button class="menu" aria-label="Open menu">☰</button>
+  <nav><a href="#stay">Stay</a><a href="#experience">Experience</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+  <a class="nav-cta" href="#booking">Book Now</a>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-media"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="eyebrow">A refined stay in Sambalpur</p>
+    <h1>Stay. Dine.<br><em>Celebrate.</em></h1>
+    <p>Comfortable rooms, memorable dining and elegant spaces for your next occasion.</p>
+    <div class="actions"><a class="btn primary" href="#booking">Check availability</a><a class="btn ghost" href="#gallery">Explore resort</a></div>
+  </div>
+  <div class="scroll">SCROLL TO DISCOVER ↓</div>
+</section>
+
+<section id="booking" class="booking-wrap">
+  <div class="booking-card">
+    <div><label>CHECK-IN</label><input id="checkin" type="date"></div>
+    <div><label>CHECK-OUT</label><input id="checkout" type="date"></div>
+    <div><label>GUESTS</label><select id="guests"><option>1 Guest</option><option selected>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5+ Guests</option></select></div>
+    <button class="btn primary" id="checkBtn">Check rooms</button>
+  </div>
+  <p id="bookingMsg" class="booking-msg"></p>
+</section>
+
+<section id="stay" class="section">
+  <div class="section-head"><p class="eyebrow">Rest well</p><h2>Rooms made for <em>comfort.</em></h2><p>Choose your stay and send a booking request directly to the resort team.</p></div>
+  <div class="cards">
+    <article class="room-card"><div class="room-img room1"></div><div class="room-body"><span>01 / DELUXE</span><h3>Deluxe Room</h3><p>Spacious, comfortable accommodation for relaxed stays.</p><button class="text-btn" data-room="Deluxe Room">Request this room →</button></div></article>
+    <article class="room-card"><div class="room-img room2"></div><div class="room-body"><span>02 / SUITE</span><h3>Suite Room</h3><p>Extra space and a more elevated stay for special trips.</p><button class="text-btn" data-room="Suite Room">Request this room →</button></div></article>
+  </div>
+</section>
+
+<section id="experience" class="split">
+  <div class="split-img"></div><div class="split-copy"><p class="eyebrow">Beyond the room</p><h2>Make the stay <em>an occasion.</em></h2><p>From dining and the rooftop swimming pool to lawns and event spaces, River Inn is designed for stays, celebrations and gatherings.</p><div class="feature-grid"><div><b>Pool</b><span>Rooftop leisure</span></div><div><b>Dining</b><span>Restaurant & meals</span></div><div><b>Events</b><span>Celebrations & weddings</span></div><div><b>Meetings</b><span>Conference spaces</span></div></div></div>
+</section>
+
+<section id="gallery" class="section dark">
+  <div class="section-head"><p class="eyebrow">Visual diary</p><h2>See the <em>experience.</em></h2><p>Replace the demo imagery below with the resort owner's original photos and videos before launch.</p></div>
+  <div class="gallery"><div class="g g1"></div><div class="g g2"></div><div class="g g3"></div><div class="g g4"></div><div class="g g5"></div><div class="g g6"></div></div>
+</section>
+
+<section id="reviews" class="section reviews">
+  <div class="section-head"><p class="eyebrow">Guest voices</p><h2>Trusted by <em>guests.</em></h2></div>
+  <div class="review-top"><strong>4.5</strong><div><div class="stars">★★★★★</div><span>Public review rating • 500+ ratings</span></div><a class="btn ghost-dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=River%20Inn%20Resorts%20Sambalpur">View on Google Maps</a></div>
+  <div class="review-grid">
+    <blockquote>“The rooms were clean and spacious, creating a relaxing atmosphere.”<cite>— Guest review, 2024</cite></blockquote>
+    <blockquote>“Comfortable stay, polite staff and a pleasant overall experience.”<cite>— Guest review, 2026</cite></blockquote>
+    <blockquote>“Great ambience and a good option for family stays and gatherings.”<cite>— Guest feedback</cite></blockquote>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div><p class="eyebrow">Find us</p><h2>Come stay with us.</h2><p>Ring Road, Durgapali, Sambalpur, Odisha 768003</p><div class="contact-actions"><a class="btn primary" href="tel:+919124557701">Call +91 9124557701</a><a class="btn outline" href="mailto:riverinnsambalpur@gmail.com">Email us</a></div></div>
+  <iframe title="River Inn Resorts location" src="https://www.google.com/maps?q=River%20Inn%20Resorts%20Sambalpur&output=embed" loading="lazy"></iframe>
+</section>
+</main>
+
+<footer><div class="brand"><span>RIVER INN</span><small>RESORTS • SAMBALPUR</small></div><p>© <span id="year"></span> River Inn Resorts. All rights reserved.</p></footer>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-box"><button class="close" id="close">×</button><p class="eyebrow">Booking request</p><h2>Reserve your <em>stay.</em></h2>
+    <form id="bookingForm">
+      <input type="hidden" id="room">
+      <label>Name<input required id="name" placeholder="Your name"></label>
+      <label>Phone<input required id="phone" type="tel" placeholder="+91"></label>
+      <label>Email<input id="email" type="email" placeholder="you@example.com"></label>
+      <div class="two"><label>Check-in<input required id="fIn" type="date"></label><label>Check-out<input required id="fOut" type="date"></label></div>
+      <label>Guests<select id="fGuests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></label>
+      <button class="btn primary full" type="submit">Send booking request</button>
+      <p id="formMsg"></p>
+    </form>
+  </div>
+</div>
+<script src="app.js"></script>
+</body></html>
